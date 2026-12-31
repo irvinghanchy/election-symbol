@@ -71,15 +71,3 @@
 pip install fonttools brotli
 python scripts/build_fonts.py
 ```
-
-## SEO 與 GitHub 專案設定（上線前檢查）
-
-1. **替換正式網址佔位符**：將 `docs/index.html`、`docs/robots.txt`、`docs/sitemap.xml` 中的 `irvinghanchy` 替換為你的 GitHub 帳號（若自訂 Repo 名稱或網域，一併替換網址）。
-2. **GitHub Repository Description（建議）**：
-   > Taiwan election ballot stamp & voting symbol variable font (wght 200–900), metric-aligned with Noto Sans CJK (1000 UPM). 台灣選舉圈選印文與票務符號可變字型。
-3. **GitHub Topics（建議）**：
-   `variable-font`, `opentype`, `typography`, `symbol-font`, `icon-font`, `woff2`, `fonttools`, `ufo`, `taiwan`, `election`, `ballot`, `voting`, `taiwan-election`, `cjk`, `source-han-sans`, `noto-sans-cjk`, `infographics`, `data-visualization`, `editorial-design`, `civic-tech`
-4. **Social Preview 與索引提交**：
-   - 於 Repo **Settings → General → Social preview** 上傳 `docs/assets/og-cover.png`。
-   - 於 Repo **About** 填入 GitHub Pages 網址，並建立 `v1.0.0` Release 附上 `ElectionSymbol-Font-Package.zip`。
-   - 上線後至 Google Search Console 提交 `sitemap.xml` 以加速索引。
