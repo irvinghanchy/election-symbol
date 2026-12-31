@@ -2,6 +2,9 @@
 
 選舉符號可變字型，對齊思源黑體 `1000 UPM` 全形等寬度量（`ascent 880` / `descent -120`），可變字重軸 `wght 200–900`，另附 8 個靜態字重與原始向量／母版檔。
 
+- 預覽請見 [專案網站](https://irvinghanchy.github.io/election-symbol/)
+- 安裝請見 [Releases](https://github.com/irvinghanchy/election-symbol/releases) 頁面
+
 ## 目錄結構
 
 ```text
