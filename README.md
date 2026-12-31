@@ -49,22 +49,6 @@
 | 打叉（90° 正交）             | `cross`     | `U+2715`, `U+2716`, `U+2717`, `U+00D7` | `U+E004` | `x` / `X` | —             |
 | 空心正三角形                 | `triangle`  | `U+25B3`, `U+25B5`                     | `U+E005` | `t` / `T` | —             |
 
-## 部署至 GitHub Pages
-
-1. 建立 GitHub Repository（例如 `<username>/election-symbol`）並推送本目錄：
-
-   ```bash
-   git init -b main
-   git add .
-   git commit -m "Initial ElectionSymbol release and Pages site"
-   git remote add origin https://github.com/<username>/election-symbol.git
-   git push -u origin main
-   ```
-
-2. 前往 Repo **Settings → Pages → Build and deployment**：
-   - 方式 A（免 Actions）：**Source** 選 `Deploy from a branch`，**Branch** 選 `main`、資料夾選 `/docs`。
-   - 方式 B（Actions）：**Source** 選 `GitHub Actions`，會自動執行 `.github/workflows/pages.yml`。
-
 ## 本地重編字型
 
 ```bash
