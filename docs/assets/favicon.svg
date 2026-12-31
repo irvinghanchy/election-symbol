@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="64" height="64">
+  <title>ElectionSymbol</title>
+  <style>
+    .bg { fill: #FFFFFF; }
+    .fg { fill: #000000; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #000000; }
+      .fg { fill: #FFFFFF; }
+    }
+  </style>
+  <rect class="bg" width="1000" height="1000"/>
+  <path class="fg" d="M 936 500 Q 936 681 808 808 Q 681 936 500 936 Q 319 936 192 808 Q 64 681 64 500 Q 64 319 192 192 Q 319 64 500 64 Q 681 64 808 192 Q 936 319 936 500 Z M 815 442 Q 794 328 705 254 Q 616 180 500 180 Q 384 180 295 254 Q 206 328 185 442 Z M 185 558 Q 205 666 288 740 Q 370 813 481 819 Q 591 826 682 764 L 476 558 Z M 764 682 Q 783 654 796 622 Q 809 591 815 558 L 640 558 Z" fill-rule="nonzero"/>
+</svg>

@@ -608,6 +608,31 @@ input[type="range"].bw-slider::-moz-range-thumb {
   font-size: 14px;
 }
 
+/* ---------- FAQ List (Monochrome Editorial) ---------- */
+.faq-list {
+  margin: 0;
+  border-top: 2px solid var(--fg);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--fg);
+  padding: 20px 0;
+}
+
+.faq-item dt {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.faq-item dd {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 2px solid var(--fg);

@@ -1,17 +1,108 @@
 <!DOCTYPE html>
 <html lang="zh-Hant" id="top">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ElectionSymbol — 選舉符號可變字型</title>
+  <title>ElectionSymbol｜台灣選舉圈選印文與投票符號可變字型（免費下載）</title>
+  <meta name="description"
+    content="ElectionSymbol 是專為台灣選票圈選印文、打勾、打叉與空心正三角形設計的可變字型（wght 200–900），對齊思源黑體 1000 UPM 全形等寬度量，提供 TTF/WOFF2、8 字重靜態檔、OpenType 樣式集與 UFO/SVG 原始檔下載。" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://irvinghanchy.github.io/election-symbol/" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preload" href="./assets/fonts/variable/ElectionSymbol-VF.woff2" as="font" type="font/woff2" crossorigin />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:site_name" content="ElectionSymbol" />
+  <meta property="og:title" content="ElectionSymbol｜台灣選舉符號可變字型" />
+  <meta property="og:description" content="收錄橫躺／直立／斜角三款圈選印文與勾叉三角符號，對齊思源黑體 1000 UPM 全形等寬，支援 wght 200–900 可變字重。" />
+  <meta property="og:url" content="https://irvinghanchy.github.io/election-symbol/" />
+  <meta property="og:image" content="https://irvinghanchy.github.io/election-symbol/assets/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ElectionSymbol 台灣選舉符號可變字型六款符號預覽" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ElectionSymbol｜台灣選舉符號可變字型" />
+  <meta name="twitter:description" content="對齊思源黑體 1000 UPM 全形等寬的台灣選舉圈選印文可變字型（TTF / WOFF2 / UFO / SVG）。" />
+  <meta name="twitter:image" content="https://irvinghanchy.github.io/election-symbol/assets/og-cover.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,700&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "ElectionSymbol",
+        "alternateName": "台灣選舉符號可變字型",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Windows, macOS, Linux, Web",
+        "inLanguage": "zh-Hant",
+        "softwareVersion": "1.0",
+        "description": "對齊思源黑體 1000 UPM 全形等寬度量的台灣選舉符號可變字型，支援 wght 200–900 字重軸，收錄橫躺／直立／斜角圈選印文、打勾、打叉與空心正三角形。",
+        "url": "https://irvinghanchy.github.io/election-symbol/",
+        "downloadUrl": "https://irvinghanchy.github.io/election-symbol/assets/ElectionSymbol-Font-Package.zip",
+        "image": "https://irvinghanchy.github.io/election-symbol/assets/og-cover.png",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TWD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "如何在 Word、Illustrator、Figma 或網頁輸入選舉圈選印文符號？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "安裝字型後將文字字型指定為 ElectionSymbol，輸入英文字母 o（橫躺）、u（直立）、s（歪 45°）、v（打勾）、x（打叉）、t（空心三角形），或直接貼上對應的標準 Unicode 碼位（如 U+25EF、U+2B55、U+25C9）即可顯示。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "為什麼圈選印文提供橫躺、直立與歪 45° 三種角度？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "實際投票蓋印時印章方向各異，本字型內建 0°（stamp.h）、-90°（stamp.v）與 45°（stamp.d）三種角度，除可直接以不同碼位或字母輸入外，亦可透過 OpenType 樣式集 ss01–ss03 切換，讓選票模擬與新聞資訊圖表更具真實感。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "可變字型（VF）與靜態字型（Static）該如何選擇？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "現代網頁、Figma、Illustrator 與新版系統建議使用單一檔案即可自由微調 200–900 字重的可變字型（ElectionSymbol-VF）；若需在舊版 Microsoft Office 或不支援可變字型的排版環境使用，請安裝 static/ttf/ 中的 8 個獨立靜態字重。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "為什麼要對齊思源黑體 1000 UPM 全形等寬度量？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "透過與思源黑體（Noto Sans CJK）一致的 1000 UPM、ascent 880 與 descent -120 垂直度量及全形等寬設計，符號與繁體中文混排時無須手動調整基線位移，即可穩定居中對齊。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
+
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
@@ -21,6 +112,7 @@
         <a href="#examples">使用範例</a>
         <a href="#guide">使用說明</a>
         <a href="#install">安裝與載點</a>
+        <a href="#faq">常見問題</a>
         <button id="themeToggle" class="btn btn-sm" type="button">深色模式</button>
       </nav>
     </div>
@@ -83,57 +175,86 @@
               <td><strong>EL</strong></td>
               <td>ExtraLight</td>
               <td><code>200</code></td>
-              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 200;font-weight:200;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
-              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-ExtraLight.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-ExtraLight.woff2" download>WOFF2</a></span></td>
+              <td class="sym"
+                style="font-family:var(--font-symbol);font-variation-settings:'wght' 200;font-weight:200;">&#x25EF;
+                &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-ExtraLight.ttf"
+                    download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-ExtraLight.woff2"
+                    download>WOFF2</a></span></td>
             </tr>
             <tr>
               <td><strong>L</strong></td>
               <td>Light</td>
               <td><code>300</code></td>
-              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 300;font-weight:300;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
-              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Light.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Light.woff2" download>WOFF2</a></span></td>
+              <td class="sym"
+                style="font-family:var(--font-symbol);font-variation-settings:'wght' 300;font-weight:300;">&#x25EF;
+                &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Light.ttf" download>TTF</a><a
+                    href="./assets/fonts/static/woff2/ElectionSymbol-Light.woff2" download>WOFF2</a></span></td>
             </tr>
             <tr>
               <td><strong>N</strong></td>
               <td>Normal</td>
               <td><code>350</code></td>
-              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 350;font-weight:350;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
-              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Normal.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Normal.woff2" download>WOFF2</a></span></td>
+              <td class="sym"
+                style="font-family:var(--font-symbol);font-variation-settings:'wght' 350;font-weight:350;">&#x25EF;
+                &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Normal.ttf"
+                    download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Normal.woff2"
+                    download>WOFF2</a></span></td>
             </tr>
             <tr>
               <td><strong>R</strong></td>
               <td>Regular</td>
               <td><code>400</code></td>
-              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 400;font-weight:400;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
-              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Regular.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Regular.woff2" download>WOFF2</a></span></td>
+              <td class="sym"
+                style="font-family:var(--font-symbol);font-variation-settings:'wght' 400;font-weight:400;">&#x25EF;
+                &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Regular.ttf"
+                    download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Regular.woff2"
+                    download>WOFF2</a></span></td>
             </tr>
             <tr>
               <td><strong>M</strong></td>
               <td>Medium</td>
               <td><code>500</code></td>
-              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 500;font-weight:500;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
-              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Medium.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Medium.woff2" download>WOFF2</a></span></td>
+              <td class="sym"
+                style="font-family:var(--font-symbol);font-variation-settings:'wght' 500;font-weight:500;">&#x25EF;
+                &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Medium.ttf"
+                    download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Medium.woff2"
+                    download>WOFF2</a></span></td>
             </tr>
             <tr>
               <td><strong>SB</strong></td>
               <td>SemiBold</td>
               <td><code>600</code></td>
-              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 600;font-weight:600;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
-              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-SemiBold.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-SemiBold.woff2" download>WOFF2</a></span></td>
+              <td class="sym"
+                style="font-family:var(--font-symbol);font-variation-settings:'wght' 600;font-weight:600;">&#x25EF;
+                &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-SemiBold.ttf"
+                    download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-SemiBold.woff2"
+                    download>WOFF2</a></span></td>
             </tr>
             <tr>
               <td><strong>B</strong></td>
               <td>Bold</td>
               <td><code>700</code></td>
-              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 700;font-weight:700;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
-              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Bold.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Bold.woff2" download>WOFF2</a></span></td>
+              <td class="sym"
+                style="font-family:var(--font-symbol);font-variation-settings:'wght' 700;font-weight:700;">&#x25EF;
+                &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Bold.ttf" download>TTF</a><a
+                    href="./assets/fonts/static/woff2/ElectionSymbol-Bold.woff2" download>WOFF2</a></span></td>
             </tr>
             <tr>
               <td><strong>H</strong></td>
               <td>Heavy</td>
               <td><code>900</code></td>
-              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 900;font-weight:900;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
-              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Heavy.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Heavy.woff2" download>WOFF2</a></span></td>
+              <td class="sym"
+                style="font-family:var(--font-symbol);font-variation-settings:'wght' 900;font-weight:900;">&#x25EF;
+                &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Heavy.ttf" download>TTF</a><a
+                    href="./assets/fonts/static/woff2/ElectionSymbol-Heavy.woff2" download>WOFF2</a></span></td>
             </tr>
           </tbody>
         </table>
@@ -297,11 +418,13 @@
       <div class="grid-3">
         <div class="grid-item">
           <h3>搭配思源黑體</h3>
-          <p>採用 <code>1000 UPM</code> 全形等寬與 <code>ascent 880 / descent -120</code> 度量。將 <code>ElectionSymbol</code> 置於 <code>font-family</code> 首位，即可與思源黑體對齊中宮與行高。</p>
+          <p>採用 <code>1000 UPM</code> 全形等寬與 <code>ascent 880 / descent -120</code> 度量。將 <code>ElectionSymbol</code> 置於
+            <code>font-family</code> 首位，即可與思源黑體對齊中宮與行高。</p>
         </div>
         <div class="grid-item">
           <h3>印文角度切換</h3>
-          <p>可直接輸入對應碼位或英文字母（<code>o</code>／<code>u</code>／<code>s</code>），也可透過 CSS、InDesign 或 Illustrator 啟用 <code>ss01</code>–<code>ss03</code> 統一替換。</p>
+          <p>可直接輸入對應碼位或英文字母（<code>o</code>／<code>u</code>／<code>s</code>），也可透過 CSS、InDesign 或 Illustrator 啟用
+            <code>ss01</code>–<code>ss03</code> 統一替換。</p>
         </div>
         <div class="grid-item">
           <h3>極簡字元集</h3>
@@ -339,6 +462,38 @@
         </div>
       </div>
     </section>
+
+    <!-- 伍、常見問題 -->
+    <section class="section" id="faq">
+      <div class="section-head">
+        <span class="section-no">伍</span>
+        <h2 class="section-title">常見問題</h2>
+      </div>
+
+      <dl class="faq-list">
+        <div class="faq-item">
+          <dt>如何在 Word、Illustrator、Figma 或網頁輸入選舉圈選印文符號？</dt>
+          <dd>安裝字型並將字體設為 <code>ElectionSymbol</code> 後，直接輸入英文字母 <code>o</code>（橫躺）、<code>u</code>（直立）、<code>s</code>（歪
+            45°）、<code>v</code>（打勾）、<code>x</code>（打叉）、<code>t</code>（空心三角形），或複製「壹、碼位對照表」中的 Unicode 符號即可顯示。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>為什麼圈選印文提供橫躺、直立與歪 45° 三種角度？</dt>
+          <dd>實務上蓋印方向並不固定，本字型收錄 0°（<code>stamp.h</code>）、-90°（<code>stamp.v</code>）與
+            45°（<code>stamp.d</code>）三款字形；除了各自對應獨立碼位，也支援透過 OpenType 樣式集 <code>ss01</code>–<code>ss03</code>
+            切換，方便製作選票示意與開票資訊圖表。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>可變字型（VF）與靜態字型（Static）該怎麼選？</dt>
+          <dd>現代瀏覽器、Figma 與新版設計軟體建議使用 <code>ElectionSymbol-VF</code>，單一檔案即可連續微調 <code>wght 200–900</code>；若環境為舊版 Office
+            或不支援可變字重的軟體，請安裝 <code>static/ttf/</code> 內的 8 個獨立靜態字重。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>為什麼要對齊思源黑體 1000 UPM 全形等寬度量？</dt>
+          <dd>採用與思源黑體（Noto Sans CJK）相同的 <code>1000 UPM</code>、<code>ascent 880</code>／<code>descent -120</code>
+            垂直度量與全形等寬，與中文字體混排時無須手動調整基線位移即可自然置中對齊。</dd>
+        </div>
+      </dl>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -350,4 +505,5 @@
 
   <script src="./app.js"></script>
 </body>
+
 </html>

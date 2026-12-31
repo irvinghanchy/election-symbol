@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://irvinghanchy.github.io/election-symbol/sitemap.xml
