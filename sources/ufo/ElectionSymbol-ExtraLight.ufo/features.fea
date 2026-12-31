@@ -1,0 +1,36 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem hani dflt;
+
+feature aalt {
+    feature ss01;
+    feature ss02;
+    feature ss03;
+} aalt;
+
+feature ss01 {
+    featureNames {
+        name "Stamp Type 1 (Horizontal)";
+        name 3 1 0x0404 "\5708\9078\5370\6587 Type 1\FF08\6A6B\8EBA\FF09";
+    };
+    sub stamp.v by stamp.h;
+    sub stamp.d by stamp.h;
+} ss01;
+
+feature ss02 {
+    featureNames {
+        name "Stamp Type 2 (Upright)";
+        name 3 1 0x0404 "\5708\9078\5370\6587 Type 2\FF08\76F4\7ACB\FF09";
+    };
+    sub stamp.h by stamp.v;
+    sub stamp.d by stamp.v;
+} ss02;
+
+feature ss03 {
+    featureNames {
+        name "Stamp Type 3 (Tilted 45 deg)";
+        name 3 1 0x0404 "\5708\9078\5370\6587 Type 3\FF08\6B6A45\00B0\FF09";
+    };
+    sub stamp.h by stamp.d;
+    sub stamp.v by stamp.d;
+} ss03;

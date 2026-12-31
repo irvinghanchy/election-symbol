@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" id="top">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ElectionSymbol — 選舉符號可變字型</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">ElectionSymbol</a>
+      <nav class="nav" aria-label="主要導覽">
+        <a href="#tables">字重與碼位</a>
+        <a href="#examples">使用範例</a>
+        <a href="#guide">使用說明</a>
+        <a href="#install">安裝與載點</a>
+        <button id="themeToggle" class="btn btn-sm" type="button">深色模式</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- CTA Hero -->
+    <section class="hero" aria-label="主視覺">
+      <div class="masthead">
+        <div class="masthead-inner">
+          <h1 class="hero-title">
+            ElectionSymbol
+            <span class="hero-title-zh">選舉符號可變字型</span>
+          </h1>
+        </div>
+      </div>
+
+      <div class="hero-spec">
+        <div>UPM 1000 全形等寬</div>
+        <div>wght 200–900</div>
+        <div>6 字形／32 碼位</div>
+      </div>
+
+      <div class="hero-symbols" aria-label="字型收錄六個符號預覽">
+        <span title="stamp.h 橫躺">&#x25EF;</span>
+        <span title="stamp.v 直立">&#x2B55;</span>
+        <span title="stamp.d 歪45°">&#x25C9;</span>
+        <span title="checkmark 打勾">&#x2713;</span>
+        <span title="cross 打叉">&#x2715;</span>
+        <span title="triangle 空心三角形">&#x25B3;</span>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="./assets/ElectionSymbol-Font-Package.zip" download>下載字型包 (.zip)</a>
+        <a class="btn" href="#install">安裝說明與載點</a>
+      </div>
+    </section>
+
+    <!-- 壹、字重與碼位對照表 -->
+    <section class="section" id="tables">
+      <div class="section-head">
+        <span class="section-no">壹</span>
+        <h2 class="section-title">字重與碼位對照表</h2>
+      </div>
+
+      <h3 class="sub-heading">字重附表（靜態輸出與可變軸實例）</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>縮寫</th>
+              <th>字重代號</th>
+              <th>wght</th>
+              <th>符號預覽</th>
+              <th>靜態字型載點</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>EL</strong></td>
+              <td>ExtraLight</td>
+              <td><code>200</code></td>
+              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 200;font-weight:200;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-ExtraLight.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-ExtraLight.woff2" download>WOFF2</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>L</strong></td>
+              <td>Light</td>
+              <td><code>300</code></td>
+              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 300;font-weight:300;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Light.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Light.woff2" download>WOFF2</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>N</strong></td>
+              <td>Normal</td>
+              <td><code>350</code></td>
+              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 350;font-weight:350;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Normal.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Normal.woff2" download>WOFF2</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>R</strong></td>
+              <td>Regular</td>
+              <td><code>400</code></td>
+              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 400;font-weight:400;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Regular.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Regular.woff2" download>WOFF2</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>M</strong></td>
+              <td>Medium</td>
+              <td><code>500</code></td>
+              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 500;font-weight:500;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Medium.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Medium.woff2" download>WOFF2</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>SB</strong></td>
+              <td>SemiBold</td>
+              <td><code>600</code></td>
+              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 600;font-weight:600;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-SemiBold.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-SemiBold.woff2" download>WOFF2</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>B</strong></td>
+              <td>Bold</td>
+              <td><code>700</code></td>
+              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 700;font-weight:700;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Bold.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Bold.woff2" download>WOFF2</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>H</strong></td>
+              <td>Heavy</td>
+              <td><code>900</code></td>
+              <td class="sym" style="font-family:var(--font-symbol);font-variation-settings:'wght' 900;font-weight:900;">&#x25EF; &#x2B55; &#x25C9; &#x2713; &#x2715; &#x25B3;</td>
+              <td><span class="dl-links"><a href="./assets/fonts/static/ttf/ElectionSymbol-Heavy.ttf" download>TTF</a><a href="./assets/fonts/static/woff2/ElectionSymbol-Heavy.woff2" download>WOFF2</a></span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-heading">Unicode 碼位與快速鍵</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>符號</th>
+              <th>Glyph</th>
+              <th>常用碼位</th>
+              <th>私用區</th>
+              <th>英文字母</th>
+              <th>OpenType</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="sym">&#x25EF;</td>
+              <td><code>stamp.h</code></td>
+              <td><code>U+25EF</code>、<code>U+25CB</code></td>
+              <td><code>U+E000</code></td>
+              <td><code>o</code> / <code>O</code></td>
+              <td>預設 / <code>ss01</code></td>
+            </tr>
+            <tr>
+              <td class="sym">&#x2B55;</td>
+              <td><code>stamp.v</code></td>
+              <td><code>U+2B55</code>、<code>U+25CE</code></td>
+              <td><code>U+E001</code></td>
+              <td><code>u</code> / <code>U</code></td>
+              <td><code>ss02</code></td>
+            </tr>
+            <tr>
+              <td class="sym">&#x25C9;</td>
+              <td><code>stamp.d</code></td>
+              <td><code>U+25C9</code>、<code>U+25CF</code></td>
+              <td><code>U+E002</code></td>
+              <td><code>s</code> / <code>S</code></td>
+              <td><code>ss03</code></td>
+            </tr>
+            <tr>
+              <td class="sym">&#x2713;</td>
+              <td><code>checkmark</code></td>
+              <td><code>U+2713</code>、<code>U+2714</code></td>
+              <td><code>U+E003</code></td>
+              <td><code>v</code> / <code>V</code></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td class="sym">&#x2715;</td>
+              <td><code>cross</code></td>
+              <td><code>U+2715</code>、<code>U+2716</code>、<code>U+2717</code>、<code>U+00D7</code></td>
+              <td><code>U+E004</code></td>
+              <td><code>x</code> / <code>X</code></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td class="sym">&#x25B3;</td>
+              <td><code>triangle</code></td>
+              <td><code>U+25B3</code>、<code>U+25B5</code></td>
+              <td><code>U+E005</code></td>
+              <td><code>t</code> / <code>T</code></td>
+              <td>—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 貳、使用範例 -->
+    <section class="section" id="examples">
+      <div class="section-head">
+        <span class="section-no">貳</span>
+        <h2 class="section-title">使用範例</h2>
+      </div>
+
+      <div class="controls-row">
+        <div class="slider-group">
+          <label class="slider-label" for="wghtSlider">wght: <span id="wghtValue">400</span></label>
+          <input id="wghtSlider" class="bw-slider" type="range" min="200" max="900" step="1" value="400" />
+        </div>
+        <div class="btn-group" aria-label="字重預設">
+          <button class="btn btn-sm" type="button" data-wght="200">EL</button>
+          <button class="btn btn-sm" type="button" data-wght="300">L</button>
+          <button class="btn btn-sm" type="button" data-wght="350">N</button>
+          <button class="btn btn-sm active" type="button" data-wght="400">R</button>
+          <button class="btn btn-sm" type="button" data-wght="500">M</button>
+          <button class="btn btn-sm" type="button" data-wght="600">SB</button>
+          <button class="btn btn-sm" type="button" data-wght="700">B</button>
+          <button class="btn btn-sm" type="button" data-wght="900">H</button>
+        </div>
+      </div>
+
+      <div class="btn-group" aria-label="圈選印文角度切換">
+        <button class="btn btn-sm active" type="button" data-ss="default">預設</button>
+        <button class="btn btn-sm" type="button" data-ss="ss01">ss01 橫躺</button>
+        <button class="btn btn-sm" type="button" data-ss="ss02">ss02 直立</button>
+        <button class="btn btn-sm" type="button" data-ss="ss03">ss03 歪45°</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="ballot-table" aria-label="模擬選票排版範例">
+          <thead>
+            <tr>
+              <th>號次</th>
+              <th>項目</th>
+              <th style="text-align:center;">圈選欄</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ballot-no">1</td>
+              <td class="ballot-item ballot-item-live">圈選印文（支援 ss01–ss03 切換）</td>
+              <td class="ballot-mark" id="liveStamp">&#x25EF;</td>
+            </tr>
+            <tr>
+              <td class="ballot-no">2</td>
+              <td class="ballot-item ballot-item-live">有效票／核對完成</td>
+              <td class="ballot-mark">&#x2713;</td>
+            </tr>
+            <tr>
+              <td class="ballot-no">3</td>
+              <td class="ballot-item ballot-item-live">無效票與待複審</td>
+              <td class="ballot-mark">&#x2715; &#x25B3;</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="code-head">
+        <span>CSS</span>
+        <button id="copyCss" class="btn btn-sm" type="button">複製程式碼</button>
+      </div>
+      <pre class="code-block" id="cssSnippet"><code>@font-face {
+  font-family: "ElectionSymbol";
+  src: url("./assets/fonts/variable/ElectionSymbol-VF.woff2") format("woff2-variations"),
+       url("./assets/fonts/variable/ElectionSymbol-VF.ttf") format("truetype-variations");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+.ballot-mark {
+  font-family: "ElectionSymbol", "Source Han Sans TC", "Noto Sans TC", sans-serif;
+  font-weight: <span id="cssWeightVal">400</span>;
+}
+
+.stamp-upright { font-feature-settings: "ss02" 1; }
+.stamp-tilted  { font-feature-settings: "ss03" 1; }</code></pre>
+    </section>
+
+    <!-- 參、使用說明 -->
+    <section class="section" id="guide">
+      <div class="section-head">
+        <span class="section-no">參</span>
+        <h2 class="section-title">使用說明</h2>
+      </div>
+
+      <div class="grid-3">
+        <div class="grid-item">
+          <h3>搭配思源黑體</h3>
+          <p>採用 <code>1000 UPM</code> 全形等寬與 <code>ascent 880 / descent -120</code> 度量。將 <code>ElectionSymbol</code> 置於 <code>font-family</code> 首位，即可與思源黑體對齊中宮與行高。</p>
+        </div>
+        <div class="grid-item">
+          <h3>印文角度切換</h3>
+          <p>可直接輸入對應碼位或英文字母（<code>o</code>／<code>u</code>／<code>s</code>），也可透過 CSS、InDesign 或 Illustrator 啟用 <code>ss01</code>–<code>ss03</code> 統一替換。</p>
+        </div>
+        <div class="grid-item">
+          <h3>極簡字元集</h3>
+          <p>除 <code>.notdef</code> 外僅含 6 個符號，未涵蓋漢字、數字與標點。排版時瀏覽器與軟體會自動回退至後方指定的內文字型。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 肆、安裝說明與載點 -->
+    <section class="section" id="install">
+      <div class="section-head">
+        <span class="section-no">肆</span>
+        <h2 class="section-title">安裝說明與載點</h2>
+      </div>
+
+      <div class="dl-bar">
+        <a class="btn btn-primary" href="./assets/ElectionSymbol-Font-Package.zip" download>完整字型包 (.zip)</a>
+        <a class="btn" href="./assets/fonts/variable/ElectionSymbol-VF.ttf" download>ElectionSymbol-VF.ttf</a>
+        <a class="btn" href="./assets/fonts/variable/ElectionSymbol-VF.woff2" download>ElectionSymbol-VF.woff2</a>
+      </div>
+      <p class="dl-note">個別靜態字重（EL–H）請至「<a href="#tables">壹、字重附表</a>」下載；完整包另含 UFO v3、DesignSpace v5、SVG 與建置腳本。</p>
+
+      <div class="grid-3">
+        <div class="grid-item">
+          <h3>Windows</h3>
+          <p>解壓縮後開啟 <code>static/ttf/</code>（靜態）或 <code>variable/</code>（可變），選取 <code>.ttf</code> 按右鍵「為所有使用者安裝」。</p>
+        </div>
+        <div class="grid-item">
+          <h3>macOS</h3>
+          <p>雙擊字型檔開啟「字體簿」，點選「安裝字體」。需在舊版 Office 使用時請優先安裝靜態 TTF。</p>
+        </div>
+        <div class="grid-item">
+          <h3>Web / GitHub Pages</h3>
+          <p>複製 <code>fonts/variable/</code> 或 <code>static/woff2/</code> 至網站目錄，套用上方 <code>@font-face</code> 即可啟用。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>ElectionSymbol · UPM 1000 · wght 200–900</span>
+      <a href="#top">回頂端</a>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

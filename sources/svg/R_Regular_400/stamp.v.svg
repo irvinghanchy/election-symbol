@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <title>ElectionSymbol Regular (400) - stamp.v</title>
+  <path d="M 500 925 Q 324 925 199 801 Q 75 676 75 500 Q 75 324 199 199 Q 324 75 500 75 Q 676 75 801 199 Q 925 324 925 500 Q 925 676 801 801 Q 676 925 500 925 Z M 528 868 Q 672 857 771 751 Q 869 645 869 500 Q 869 355 771 249 Q 672 143 528 132 Z M 472 132 Q 330 143 233 246 Q 135 349 131 491 Q 128 633 220 740 L 472 488 Z M 260 780 Q 304 818 359 841 Q 413 863 472 868 L 472 568 Z" fill="#000000" fill-rule="nonzero"/>
+</svg>

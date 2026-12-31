@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>.notdef</key>
+	<string>_notdef.glif</string>
+	<key>checkmark</key>
+	<string>checkmark.glif</string>
+	<key>cross</key>
+	<string>cross.glif</string>
+	<key>stamp.d</key>
+	<string>stamp_d.glif</string>
+	<key>stamp.h</key>
+	<string>stamp_h.glif</string>
+	<key>stamp.v</key>
+	<string>stamp_v.glif</string>
+	<key>triangle</key>
+	<string>triangle.glif</string>
+</dict>
+</plist>

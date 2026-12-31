@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<glyph name="triangle" format="2">
+  <advance width="1000"/>
+  <unicode hex="0054"/>
+  <unicode hex="0074"/>
+  <unicode hex="25B3"/>
+  <unicode hex="25B5"/>
+  <unicode hex="E005"/>
+  <outline>
+    <contour>
+      <point x="500" y="721" type="line"/>
+      <point x="905" y="19" type="line"/>
+      <point x="95" y="19" type="line"/>
+    </contour>
+    <contour>
+      <point x="500" y="593" type="line"/>
+      <point x="206" y="83" type="line"/>
+      <point x="794" y="83" type="line"/>
+    </contour>
+  </outline>
+</glyph>

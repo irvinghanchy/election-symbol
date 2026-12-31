@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="200" maximum="900" default="400"/>
+  </axes>
+  <sources>
+    <source filename="../../ufo/ElectionSymbol-ExtraLight.ufo" name="ElectionSymbol-ExtraLight" familyname="ElectionSymbol" stylename="ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </source>
+    <source filename="../../ufo/ElectionSymbol-Regular.ufo" name="ElectionSymbol-Regular" familyname="ElectionSymbol" stylename="Regular">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="../../ufo/ElectionSymbol-Heavy.ufo" name="ElectionSymbol-Heavy" familyname="ElectionSymbol" stylename="Heavy">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="ElectionSymbol-ExtraLight" familyname="ElectionSymbol" stylename="ExtraLight" filename="../static/ttf/ElectionSymbol-ExtraLight.ttf" postscriptfontname="ElectionSymbol-ExtraLight" stylemapfamilyname="ElectionSymbol ExtraLight" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance name="ElectionSymbol-Light" familyname="ElectionSymbol" stylename="Light" filename="../static/ttf/ElectionSymbol-Light.ttf" postscriptfontname="ElectionSymbol-Light" stylemapfamilyname="ElectionSymbol Light" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="ElectionSymbol-Normal" familyname="ElectionSymbol" stylename="Normal" filename="../static/ttf/ElectionSymbol-Normal.ttf" postscriptfontname="ElectionSymbol-Normal" stylemapfamilyname="ElectionSymbol Normal" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="350"/>
+      </location>
+    </instance>
+    <instance name="ElectionSymbol-Regular" familyname="ElectionSymbol" stylename="Regular" filename="../static/ttf/ElectionSymbol-Regular.ttf" postscriptfontname="ElectionSymbol-Regular" stylemapfamilyname="ElectionSymbol" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="ElectionSymbol-Medium" familyname="ElectionSymbol" stylename="Medium" filename="../static/ttf/ElectionSymbol-Medium.ttf" postscriptfontname="ElectionSymbol-Medium" stylemapfamilyname="ElectionSymbol Medium" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="ElectionSymbol-SemiBold" familyname="ElectionSymbol" stylename="SemiBold" filename="../static/ttf/ElectionSymbol-SemiBold.ttf" postscriptfontname="ElectionSymbol-SemiBold" stylemapfamilyname="ElectionSymbol SemiBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="ElectionSymbol-Bold" familyname="ElectionSymbol" stylename="Bold" filename="../static/ttf/ElectionSymbol-Bold.ttf" postscriptfontname="ElectionSymbol-Bold" stylemapfamilyname="ElectionSymbol" stylemapstylename="bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="ElectionSymbol-Heavy" familyname="ElectionSymbol" stylename="Heavy" filename="../static/ttf/ElectionSymbol-Heavy.ttf" postscriptfontname="ElectionSymbol-Heavy" stylemapfamilyname="ElectionSymbol Heavy" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

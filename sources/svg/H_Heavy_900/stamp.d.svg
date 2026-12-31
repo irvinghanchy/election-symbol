@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <title>ElectionSymbol Heavy (900) - stamp.d</title>
+  <path d="M 808 808 Q 681 936 500 936 Q 319 936 192 808 Q 64 681 64 500 Q 64 319 192 192 Q 319 64 500 64 Q 681 64 808 192 Q 936 319 936 500 Q 936 681 808 808 Z M 764 682 Q 829 586 819 471 Q 808 356 726 274 Q 644 192 529 181 Q 414 171 318 236 Z M 236 318 Q 174 409 181 519 Q 187 630 260 712 Q 334 795 442 815 L 442 524 Z M 558 815 Q 591 809 622 796 Q 654 783 682 764 L 558 640 Z" fill="#000000" fill-rule="nonzero"/>
+</svg>

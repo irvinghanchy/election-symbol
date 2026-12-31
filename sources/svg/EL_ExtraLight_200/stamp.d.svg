@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <title>ElectionSymbol ExtraLight (200) - stamp.d</title>
+  <path d="M 796 796 Q 673 918 500 918 Q 327 918 204 796 Q 82 673 82 500 Q 82 327 204 204 Q 327 82 500 82 Q 673 82 796 204 Q 918 327 918 500 Q 918 673 796 796 Z M 786 768 Q 895 652 892 493 Q 889 335 777 223 Q 665 111 507 108 Q 348 105 232 214 Z M 214 232 Q 106 347 108 504 Q 110 662 220 774 Q 330 887 487 892 L 487 505 Z M 513 892 Q 584 889 650 862 Q 716 835 768 786 L 513 531 Z" fill="#000000" fill-rule="nonzero"/>
+</svg>

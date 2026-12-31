@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<glyph name="checkmark" format="2">
+  <advance width="1000"/>
+  <unicode hex="0056"/>
+  <unicode hex="0076"/>
+  <unicode hex="2713"/>
+  <unicode hex="2714"/>
+  <unicode hex="E003"/>
+  <outline>
+    <contour>
+      <point x="160" y="410" type="line"/>
+      <point x="376" y="194" type="line"/>
+      <point x="840" y="659" type="line"/>
+      <point x="887" y="612" type="line"/>
+      <point x="376" y="101" type="line"/>
+      <point x="113" y="363" type="line"/>
+    </contour>
+  </outline>
+</glyph>
